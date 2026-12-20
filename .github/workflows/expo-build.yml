@@ -5,12 +5,14 @@ on:
   workflow_dispatch:
     inputs:
       profile:
-        description: "Select build type"
+        description: "Select Android build type"
         required: true
         type: choice
+        default: preview
         options:
           - development
           - preview
+          - production
 
   push:
     branches:
@@ -20,6 +22,7 @@ on:
       - "app/**"
       - "assets/**"
       - "app.json"
+      - "app.config.js"
       - "eas.json"
       - "package.json"
       - "bun.lock"
@@ -50,9 +53,21 @@ jobs:
           eas-version: latest
           token: ${{ secrets.EXPO_TOKEN }}
 
-      - name: Build Android APK
+      - name: Verify Expo Configuration
+        run: |
+          echo "Build Profile: $BUILD_PROFILE"
+          bunx expo config --json
+
+        env:
+          APP_VARIANT: ${{ inputs.profile || 'preview' }}
+          BUILD_PROFILE: ${{ inputs.profile || 'preview' }}
+
+      - name: Build Android
         run: |
           eas build \
             --platform android \
-            --profile ${{ inputs.profile || 'preview' }} \
+            --profile "$BUILD_PROFILE" \
             --non-interactive
+        env:
+          APP_VARIANT: ${{ inputs.profile || 'preview' }}
+          BUILD_PROFILE: ${{ inputs.profile || 'preview' }}
