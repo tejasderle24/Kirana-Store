@@ -7,7 +7,7 @@
       "dependencies": {
         "@expo/ui": "~57.0.26",
         "expo": "~57.0.34",
-        "expo-camera": "^58.0.15",
+        "expo-camera": "~57.0.6",
         "expo-constants": "~57.0.25",
         "expo-device": "~57.0.2",
         "expo-font": "~57.0.4",
@@ -545,7 +545,7 @@
 
     "expo-asset": ["expo-asset@57.0.22", "", { "dependencies": { "@expo/image-utils": "^0.11.7", "expo-constants": "~57.0.25" }, "peerDependencies": { "expo": "*", "react": "*", "react-native": "*" } }, "sha512-cWWqooP21M0nq+KMu9UjKH6MvZ5ZwGGx26PUC6Vqopd9fqSNCBDk2WrFyIVqoJm/Wr35UV2IAiW+9suyCz55Rg=="],
 
-    "expo-camera": ["expo-camera@58.0.15", "", { "dependencies": { "barcode-detector": "^3.0.0" }, "peerDependencies": { "expo": "*", "react": "*", "react-native": "*", "react-native-web": "*" }, "optionalPeers": ["react-native-web"] }, "sha512-ijacifX3f8TgCSuVaXkd6I/TdOHXwbicEK2Y8l7+Toe/B7WIgxCsQivpH6N6B8ylmRYraCvTdLaZ+roWxeOTOQ=="],
+    "expo-camera": ["expo-camera@57.0.6", "", { "dependencies": { "barcode-detector": "^3.0.0" }, "peerDependencies": { "expo": "*", "react": "*", "react-native": "*", "react-native-web": "*" }, "optionalPeers": ["react-native-web"] }, "sha512-eswB77bOzQ2OEvll/hV5VnzywaICFnYF21HIwcyokebFcSTSMfGQk8+VW06DRec9JnWuRExs0QXlfxyMPjS6KQ=="],
 
     "expo-constants": ["expo-constants@57.0.25", "", { "dependencies": { "@expo/env": "~2.4.4" }, "peerDependencies": { "expo": "*", "react-native": "*" } }, "sha512-guFeTSjBaOSQpmuEhveWfC9aAPQp8M8F9gbIoOju/FZbhwULTDymS/l0ZfqxR16KuaDf1y090jJ5TUbOYkNo5w=="],
 
